@@ -1,0 +1,37 @@
+{
+  "name": "dsh-farm-delegation-policy",
+  "version": "0.1.0",
+  "description": "Host subagent admission limit sized for the specialist roster",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarioCodarin/dsh-farm-delegation-policy.git"
+  },
+  "files": [
+    "patches",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "patches/delegation.yml"
+      ]
+    }
+  },
+  "farmPlugin": {
+    "kind": "config",
+    "generated": true
+  }
+}

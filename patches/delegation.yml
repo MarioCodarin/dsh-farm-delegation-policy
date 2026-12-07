@@ -1,0 +1,3 @@
+- id: subagent
+  config:
+    maxActiveSubagents: 21
